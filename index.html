@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LetMeGlowUp - AI-Powered Beauty & Fashion Platform</title>
+    <meta
+      name="description"
+      content="Transform your beauty journey with AI-powered recommendations, personalized skincare routines, and expert fashion advice. Join thousands of women discovering their best selves."
+    />
+    <meta
+      name="keywords"
+      content="beauty, fashion, AI, skincare, makeup, wellness, personalized recommendations"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#ff69b4" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://letmeglowup.com/" />
+    <meta
+      property="og:title"
+      content="LetMeGlowUp - AI-Powered Beauty & Fashion Platform"
+    />
+    <meta
+      property="og:description"
+      content="Transform your beauty journey with AI-powered recommendations and personalized advice."
+    />
+    <meta property="og:image" content="assets/images/og-image.jpg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="LetMeGlowUp - AI-Powered Beauty & Fashion Platform"
+    />
+    <meta
+      name="twitter:description"
+      content="Transform your beauty journey with AI-powered recommendations and personalized advice."
+    />
+    <meta name="twitter:image" content="assets/images/og-image.jpg" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav container">
+        <div class="nav__logo">
+          <a href="index.html">LetMeGlowUp</a>
+        </div>
+
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="fashion.html" class="nav__link">Fashion</a>
+            </li>
+            <li class="nav__item">
+              <a href="glow.html" class="nav__link">Glow</a>
+            </li>
+            <li class="nav__item">
+              <a href="shop.html" class="nav__link">Shop</a>
+            </li>
+            <li class="nav__item">
+              <a href="courses.html" class="nav__link">Courses</a>
+            </li>
+            <li class="nav__item">
+              <a href="ai-tools.html" class="nav__link">AI Tools</a>
+            </li>
+            <li class="nav__item">
+              <a href="quiz.html" class="nav__link">Quiz</a>
+            </li>
+            <li class="nav__item">
+              <a href="about.html" class="nav__link">About</a>
+            </li>
+            <li class="nav__item">
+              <a href="contact.html" class="nav__link">Contact</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="nav__actions">
+          <button class="nav__search" id="search-toggle">
+            <i class="icon-search"></i>
+          </button>
+          <button class="nav__toggle" id="nav-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero__container container">
+          <div class="hero__content" data-aos="fade-up">
+            <h1 class="hero__title">Transform Your Beauty Journey with AI</h1>
+            <p class="hero__description">
+              Get personalized skincare routines, fashion recommendations, and
+              expert beauty advice powered by artificial intelligence.
+            </p>
+            <div class="hero__buttons">
+              <a href="quiz.html" class="btn btn--primary"
+                >Start Your Glow Up</a
+              >
+              <a href="ai-tools.html" class="btn btn--secondary"
+                >Try AI Tools</a
+              >
+            </div>
+          </div>
+          <div class="hero__carousel" data-aos="fade-left">
+            <div class="carousel__container">
+              <div class="carousel__slide active">
+                <img
+                  src="assets/images/hero-image-1.jpg"
+                  alt="Beauty transformation with skincare products"
+                />
+                <div class="carousel__overlay">
+                  <h3>Skincare Essentials</h3>
+                  <p>Discover your perfect routine</p>
+                </div>
+              </div>
+              <div class="carousel__slide">
+                <img
+                  src="assets/images/hero-image-2.jpg"
+                  alt="Fashion styling and outfit inspiration"
+                />
+                <div class="carousel__overlay">
+                  <h3>Style Inspiration</h3>
+                  <p>Find your signature look</p>
+                </div>
+              </div>
+              <div class="carousel__slide">
+                <img
+                  src="assets/images/hero-image-3.jpg"
+                  alt="Makeup transformation and beauty tips"
+                />
+                <div class="carousel__overlay">
+                  <h3>Makeup Magic</h3>
+                  <p>Master the art of beauty</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Carousel Navigation -->
+            <div class="carousel__nav">
+              <button
+                class="carousel__btn carousel__btn--prev"
+                aria-label="Previous slide"
+              >
+                <i class="icon-arrow-left"></i>
+              </button>
+              <div class="carousel__dots">
+                <button
+                  class="carousel__dot active"
+                  data-slide="0"
+                  aria-label="Go to slide 1"
+                ></button>
+                <button
+                  class="carousel__dot"
+                  data-slide="1"
+                  aria-label="Go to slide 2"
+                ></button>
+                <button
+                  class="carousel__dot"
+                  data-slide="2"
+                  aria-label="Go to slide 3"
+                ></button>
+              </div>
+              <button
+                class="carousel__btn carousel__btn--next"
+                aria-label="Next slide"
+              >
+                <i class="icon-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section class="features">
+        <div class="container">
+          <h2 class="section__title" data-aos="fade-up">
+            Why Choose LetMeGlowUp?
+          </h2>
+          <div class="features__grid">
+            <div class="feature__card" data-aos="fade-up" data-aos-delay="100">
+              <div class="feature__icon">
+                <i class="icon-ai"></i>
+              </div>
+              <h3 class="feature__title">AI-Powered Recommendations</h3>
+              <p class="feature__description">
+                Get personalized beauty and fashion advice tailored to your
+                unique needs.
+              </p>
+            </div>
+            <div class="feature__card" data-aos="fade-up" data-aos-delay="200">
+              <div class="feature__icon">
+                <i class="icon-expert"></i>
+              </div>
+              <h3 class="feature__title">Expert Guidance</h3>
+              <p class="feature__description">
+                Access insights from beauty professionals and fashion experts.
+              </p>
+            </div>
+            <div class="feature__card" data-aos="fade-up" data-aos-delay="300">
+              <div class="feature__icon">
+                <i class="icon-community"></i>
+              </div>
+              <h3 class="feature__title">Supportive Community</h3>
+              <p class="feature__description">
+                Connect with like-minded women on their beauty journey.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Shop Disclosure Section -->
+      <section class="shop-disclosure">
+        <div class="container">
+          <div class="shop-disclosure__content" data-aos="fade-up">
+            <h3 class="shop-disclosure__title">
+              Transparent Product Recommendations
+            </h3>
+            <p class="shop-disclosure__text">
+              When you shop through our recommended products, we may earn a
+              small commission at no extra cost to you. This helps support our
+              platform and allows us to continue providing free AI tools and
+              beauty advice.
+              <a href="#affiliate-disclosure" class="shop-disclosure__link"
+                >Learn more about our affiliate partnerships</a
+              >.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter Section -->
+      <section class="newsletter">
+        <div class="container">
+          <div class="newsletter__content" data-aos="fade-up">
+            <h2 class="newsletter__title">
+              Get Beauty Tips Delivered to Your Inbox
+            </h2>
+            <p class="newsletter__description">
+              Join 10,000+ women receiving weekly beauty and fashion
+              inspiration.
+            </p>
+            <form class="newsletter__form" id="newsletter-form">
+              <input
+                type="email"
+                placeholder="Enter your email"
+                class="newsletter__input"
+                required
+              />
+              <button type="submit" class="btn btn--primary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__content">
+          <div class="footer__brand">
+            <h3 class="footer__logo">LetMeGlowUp</h3>
+            <p class="footer__description">
+              Your AI-powered beauty and fashion companion.
+            </p>
+          </div>
+          <div class="footer__links">
+            <div class="footer__column">
+              <h4 class="footer__title">Platform</h4>
+              <ul class="footer__list">
+                <li><a href="fashion.html">Fashion</a></li>
+                <li><a href="glow.html">Glow</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="courses.html">Courses</a></li>
+              </ul>
+            </div>
+            <div class="footer__column">
+              <h4 class="footer__title">Tools</h4>
+              <ul class="footer__list">
+                <li><a href="ai-tools.html">AI Tools</a></li>
+                <li><a href="quiz.html">Beauty Quiz</a></li>
+                <li><a href="search-results.html">Search</a></li>
+              </ul>
+            </div>
+            <div class="footer__column">
+              <h4 class="footer__title">Support</h4>
+              <ul class="footer__list">
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+              </ul>
+            </div>
+            <div class="footer__column">
+              <h4 class="footer__title">Legal</h4>
+              <ul class="footer__list">
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="terms.html">Terms of Service</a></li>
+                <li>
+                  <a href="#affiliate-disclosure">Affiliate Disclosure</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Affiliate Disclosure -->
+        <div class="footer__disclosure" id="affiliate-disclosure">
+          <div class="disclosure__content">
+            <h4 class="disclosure__title">Affiliate Disclosure</h4>
+            <p class="disclosure__text">
+              LetMeGlowUp is a participant in various affiliate programs,
+              including but not limited to Amazon Associates, and other beauty
+              and fashion affiliate networks. This means we may earn commissions
+              from qualifying purchases made through links on our website. These
+              commissions help support the maintenance and development of our
+              platform and allow us to continue providing free content and AI
+              tools to our community.
+            </p>
+            <p class="disclosure__text">
+              We only recommend products that we genuinely believe in and that
+              align with our mission to help women discover their best beauty
+              and fashion choices. All opinions expressed on this website are
+              our own and are not influenced by affiliate partnerships.
+            </p>
+            <p class="disclosure__text">
+              <strong>Transparency Promise:</strong> We will always clearly mark
+              affiliate links and sponsored content. Your trust is our priority,
+              and we're committed to maintaining full transparency in all our
+              recommendations.
+            </p>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copyright">
+            &copy; 2024 LetMeGlowUp. All rights reserved. |
+            <a href="#affiliate-disclosure" class="footer__disclosure-link"
+              >Affiliate Disclosure</a
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
